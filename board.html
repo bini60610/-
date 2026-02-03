@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>게시판</title>
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <a href="index.html">홈</a>
+                <a href="about.html">소개</a>
+                <a href="board.html">게시판</a>
+            </nav>
+        </header>
+        <main>
+            <h1>게시판</h1>
+            <div class="board-controls">
+                <input id="searchInput" type="text" placeholder="검색(제목/내용)..." />
+                <select id="sortSelect">
+                    <option value="new">최신순</option>
+                    <option value="old">오래된순</option>
+                </select>
+            </div>
+            <p><a href="write.html">글쓰기</a></p>
+            <div class="table-wrap">
+                <table class="board">
+                    <thead>
+                        <tr>
+                            <th>번호</th>
+                            <th>제목</th>
+                            <th>작성자</th>
+                            <th>날짜</th>
+                        </tr>
+                    </thead>
+                    <tbody id="postBody">
+                    </tbody>
+                </table>
+            </div>
+        </main>
+        <footer>
+            <p>© 2026 My Board</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
