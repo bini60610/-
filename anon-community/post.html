@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>게시글</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <a href="index.html">홈</a>
+                <a href="about.html">소개</a>
+                <a href="board.html">게시판</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1 id="postTitle">로딩중...</h1>
+            <p id="postMeta"></p>
+            <hr />
+            <div id="postContent" style="white-space: pre-wrap;"></div>
+            <div id="editForm" style="display:none; margin-top: 16px;">
+                <div style="margin-bottom: 8px;">
+                    <label for="editTitle">제목</label><br />
+                    <input id="editTitle" type="text" style="width: 100%;" />
+                </div>
+
+                <div style="margin-bottom: 8px;">
+                    <label for="editContent">내용</label><br />
+                    <textarea id="editContent" rows="8" style="width: 100%;"></textarea>
+                </div>
+
+                <button id="saveEditBtn" type="button">수정 저장</button>
+                <button id="cancelEditBtn" type="button">취소</button>
+            </div>
+
+            <p style="margin-top: 20px;">
+                <a href="board.html">목록으로</a>
+                <button id="editBtn" type="button">수정</button>
+                <button id="deleteBtn">삭제</button>
+            </p>
+        </main>
+
+        <footer>
+            <p>게시글 페이지</p>
+
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
